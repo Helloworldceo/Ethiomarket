@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout – EthioMarket</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="header-top">🔒 Secure Checkout — Your data is encrypted and protected</div>
+
+  <header class="header">
+    <div class="header-main">
+      <a href="index.html" class="logo">
+        <svg class="logo-icon" viewBox="0 0 36 36" fill="none"><ellipse cx="18" cy="18" rx="14" ry="17" fill="#007A3D"/><ellipse cx="18" cy="18" rx="9" ry="12" fill="#F2C94C"/><ellipse cx="18" cy="18" rx="4" ry="7" fill="#DA121A"/><path d="M18 6 C18 6, 22 14, 18 30 C18 30, 14 14, 18 6Z" fill="#007A3D" opacity="0.6"/></svg>
+        <span><span>Ethio</span><span>Market</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="cart.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-badge">🛒 <span class="count">3</span></a>
+      </div>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-header">
+      <a href="index.html" class="logo"><span><span>Ethio</span><span>Market</span></span></a>
+      <button class="mobile-nav-close" id="mobileNavClose">✕</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="cart.html">Cart</a>
+    </nav>
+  </div>
+
+  <div class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <a href="cart.html">Cart</a> <span>/</span> <strong>Checkout</strong>
+      </div>
+      <h1>Checkout</h1>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="checkout-layout">
+      <!-- Forms -->
+      <div>
+        <!-- Contact -->
+        <div class="form-section">
+          <h3>📧 Contact Information</h3>
+          <div class="form-row single">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="your@email.com">
+            </div>
+          </div>
+          <label style="display:flex; align-items:center; gap:8px; font-size:0.85rem; color:var(--color-text-light); cursor:pointer;">
+            <input type="checkbox" style="accent-color:var(--color-primary);"> Keep me updated with news and offers
+          </label>
+        </div>
+
+        <!-- Shipping -->
+        <div class="form-section">
+          <h3>📦 Shipping Address</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" placeholder="First name">
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" placeholder="Last name">
+            </div>
+          </div>
+          <div class="form-row single">
+            <div class="form-group">
+              <label for="address">Address</label>
+              <input type="text" id="address" placeholder="Street address">
+            </div>
+          </div>
+          <div class="form-row single">
+            <div class="form-group">
+              <label for="apt">Apartment, suite, etc. (optional)</label>
+              <input type="text" id="apt" placeholder="Apt, suite, unit">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="city">City</label>
+              <input type="text" id="city" placeholder="City">
+            </div>
+            <div class="form-group">
+              <label for="state">State / Province</label>
+              <input type="text" id="state" placeholder="State">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="zip">ZIP / Postal Code</label>
+              <input type="text" id="zip" placeholder="ZIP code">
+            </div>
+            <div class="form-group">
+              <label for="country">Country</label>
+              <select id="country">
+                <option>United States</option>
+                <option>Canada</option>
+                <option>United Kingdom</option>
+                <option>Ethiopia</option>
+                <option>Germany</option>
+                <option>Australia</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row single">
+            <div class="form-group">
+              <label for="phone">Phone (optional)</label>
+              <input type="tel" id="phone" placeholder="+1 (555) 000-0000">
+            </div>
+          </div>
+        </div>
+
+        <!-- Delivery -->
+        <div class="form-section">
+          <h3>🚚 Delivery Method</h3>
+          <div class="payment-methods">
+            <label class="payment-option active">
+              <input type="radio" name="delivery" checked>
+              <div>
+                <span class="payment-label">Standard Shipping</span>
+                <p style="font-size:0.82rem; color:var(--color-text-muted); margin:0;">5-10 business days</p>
+              </div>
+              <span style="margin-left:auto; font-weight:700;">$9.99</span>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="delivery">
+              <div>
+                <span class="payment-label">Express Shipping</span>
+                <p style="font-size:0.82rem; color:var(--color-text-muted); margin:0;">2-4 business days</p>
+              </div>
+              <span style="margin-left:auto; font-weight:700;">$19.99</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Payment -->
+        <div class="form-section">
+          <h3>💳 Payment Method</h3>
+          <div class="payment-methods">
+            <label class="payment-option active">
+              <input type="radio" name="payment" checked>
+              <span class="payment-label">💳 Credit / Debit Card</span>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="payment">
+              <span class="payment-label">🅿️ PayPal</span>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="payment">
+              <span class="payment-label">🇪🇹 Chapa (Ethiopian Payment)</span>
+            </label>
+          </div>
+
+          <div class="mt-3">
+            <div class="form-row single">
+              <div class="form-group">
+                <label for="cardNumber">Card Number</label>
+                <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="expiry">Expiry Date</label>
+                <input type="text" id="expiry" placeholder="MM / YY">
+              </div>
+              <div class="form-group">
+                <label for="cvv">CVV</label>
+                <input type="text" id="cvv" placeholder="123">
+              </div>
+            </div>
+            <div class="form-row single">
+              <div class="form-group">
+                <label for="cardName">Name on Card</label>
+                <input type="text" id="cardName" placeholder="Full name as on card">
+              </div>
+            </div>
+          </div>
+
+          <div class="secure-badge">
+            🔒 Your payment information is encrypted and secure
+          </div>
+        </div>
+      </div>
+
+      <!-- Order Summary -->
+      <div>
+        <div class="cart-summary">
+          <h3>Order Summary</h3>
+
+          <div style="display:flex; gap:12px; margin-bottom:16px; padding-bottom:16px; border-bottom:1px solid var(--color-border-light);">
+            <div style="width:56px; height:56px; background:var(--color-bg); border-radius:var(--radius-sm); background-image:url('https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=200&q=80'); background-size:cover; flex-shrink:0; position:relative;">
+              <span style="position:absolute; top:-6px; right:-6px; background:var(--color-text); color:white; font-size:0.65rem; width:18px; height:18px; border-radius:50%; display:flex; align-items:center; justify-content:center;">2</span>
+            </div>
+            <div style="flex:1;">
+              <p style="font-weight:600; font-size:0.85rem; margin:0;">Yirgacheffe Coffee Beans</p>
+              <p style="font-size:0.78rem; color:var(--color-text-muted); margin:0;">1 lb × 2</p>
+            </div>
+            <span style="font-weight:600; font-size:0.88rem;">$37.98</span>
+          </div>
+
+          <div style="display:flex; gap:12px; margin-bottom:16px; padding-bottom:16px; border-bottom:1px solid var(--color-border-light);">
+            <div style="width:56px; height:56px; background:var(--color-bg); border-radius:var(--radius-sm); background-image:url('https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=200&q=80'); background-size:cover; flex-shrink:0; position:relative;">
+              <span style="position:absolute; top:-6px; right:-6px; background:var(--color-text); color:white; font-size:0.65rem; width:18px; height:18px; border-radius:50%; display:flex; align-items:center; justify-content:center;">1</span>
+            </div>
+            <div style="flex:1;">
+              <p style="font-weight:600; font-size:0.85rem; margin:0;">Berbere Spice Blend</p>
+              <p style="font-size:0.78rem; color:var(--color-text-muted); margin:0;">200g × 1</p>
+            </div>
+            <span style="font-weight:600; font-size:0.88rem;">$12.99</span>
+          </div>
+
+          <div style="display:flex; gap:12px; margin-bottom:16px; padding-bottom:16px; border-bottom:1px solid var(--color-border-light);">
+            <div style="width:56px; height:56px; background:var(--color-bg); border-radius:var(--radius-sm); background-image:url('https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=200&q=80'); background-size:cover; flex-shrink:0; position:relative;">
+              <span style="position:absolute; top:-6px; right:-6px; background:var(--color-text); color:white; font-size:0.65rem; width:18px; height:18px; border-radius:50%; display:flex; align-items:center; justify-content:center;">1</span>
+            </div>
+            <div style="flex:1;">
+              <p style="font-weight:600; font-size:0.85rem; margin:0;">Frankincense Resin</p>
+              <p style="font-size:0.78rem; color:var(--color-text-muted); margin:0;">100g × 1</p>
+            </div>
+            <span style="font-weight:600; font-size:0.88rem;">$14.99</span>
+          </div>
+
+          <div class="promo-field">
+            <input type="text" placeholder="Discount code">
+            <button>Apply</button>
+          </div>
+
+          <div class="summary-line"><span>Subtotal</span><span>$65.96</span></div>
+          <div class="summary-line"><span>Shipping</span><span>$9.99</span></div>
+          <div class="summary-line"><span>Tax</span><span>$5.28</span></div>
+          <div class="summary-line total"><span>Total</span><span class="amount">$81.23</span></div>
+
+          <button class="btn btn-primary btn-lg btn-block mt-3">🔒 Place Order</button>
+
+          <p style="font-size:0.78rem; color:var(--color-text-muted); text-align:center; margin-top:12px;">
+            By placing your order, you agree to our <a href="#" style="color:var(--color-primary);">Terms of Service</a> and <a href="#" style="color:var(--color-primary);">Privacy Policy</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer" style="margin-top:64px;">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="color:white"><svg class="logo-icon" viewBox="0 0 36 36" fill="none"><ellipse cx="18" cy="18" rx="14" ry="17" fill="#007A3D"/><ellipse cx="18" cy="18" rx="9" ry="12" fill="#F2C94C"/><ellipse cx="18" cy="18" rx="4" ry="7" fill="#DA121A"/></svg><span><span>Ethio</span><span>Market</span></span></a>
+          <p>Bringing the finest Ethiopian products to the world.</p>
+        </div>
+        <div><h5>Shop</h5><ul class="footer-links"><li><a href="shop.html">All Products</a></li></ul></div>
+        <div><h5>Company</h5><ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="#">Contact</a></li></ul></div>
+        <div><h5>Support</h5><ul class="footer-links"><li><a href="#">FAQ</a></li><li><a href="#">Shipping</a></li><li><a href="#">Privacy</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 EthioMarket. All rights reserved.</p></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

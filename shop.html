@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop – EthioMarket</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="header-top">🌿 Free shipping on orders over $75 — Proudly Ethiopian-owned</div>
+
+  <header class="header">
+    <div class="header-main">
+      <a href="index.html" class="logo">
+        <svg class="logo-icon" viewBox="0 0 36 36" fill="none"><ellipse cx="18" cy="18" rx="14" ry="17" fill="#007A3D"/><ellipse cx="18" cy="18" rx="9" ry="12" fill="#F2C94C"/><ellipse cx="18" cy="18" rx="4" ry="7" fill="#DA121A"/><path d="M18 6 C18 6, 22 14, 18 30 C18 30, 14 14, 18 6Z" fill="#007A3D" opacity="0.6"/></svg>
+        <span><span>Ethio</span><span>Market</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html" class="active">Shop</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="cart.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#">🔍</a>
+        <a href="#">👤</a>
+        <a href="cart.html" class="cart-badge">🛒 <span class="count">3</span></a>
+      </div>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-header">
+      <a href="index.html" class="logo"><span><span>Ethio</span><span>Market</span></span></a>
+      <button class="mobile-nav-close" id="mobileNavClose">✕</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="cart.html">Cart</a>
+    </nav>
+  </div>
+
+  <div class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <strong>Shop All</strong>
+      </div>
+      <h1>Shop All Products</h1>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="shop-layout">
+      <!-- Sidebar -->
+      <aside class="shop-sidebar">
+        <div class="filter-group">
+          <h5>Category</h5>
+          <label><input type="checkbox" checked> Coffee &amp; Tea (24)</label>
+          <label><input type="checkbox"> Spices &amp; Berbere (18)</label>
+          <label><input type="checkbox"> Traditional Clothing (12)</label>
+          <label><input type="checkbox"> Handicrafts &amp; Jewelry (15)</label>
+          <label><input type="checkbox"> Natural Beauty (10)</label>
+          <label><input type="checkbox"> Gifts &amp; Bundles (8)</label>
+        </div>
+        <div class="filter-group">
+          <h5>Price Range</h5>
+          <label><input type="radio" name="price" checked> All Prices</label>
+          <label><input type="radio" name="price"> Under $15</label>
+          <label><input type="radio" name="price"> $15 – $30</label>
+          <label><input type="radio" name="price"> $30 – $50</label>
+          <label><input type="radio" name="price"> Over $50</label>
+        </div>
+        <div class="filter-group">
+          <h5>Rating</h5>
+          <label><input type="checkbox"> ★★★★★ (5)</label>
+          <label><input type="checkbox"> ★★★★☆ &amp; up</label>
+          <label><input type="checkbox"> ★★★☆☆ &amp; up</label>
+        </div>
+        <div class="filter-group">
+          <h5>Availability</h5>
+          <label><input type="checkbox" checked> In Stock</label>
+          <label><input type="checkbox"> On Sale</label>
+        </div>
+      </aside>
+
+      <!-- Products -->
+      <div>
+        <div class="shop-toolbar">
+          <span class="results-count">Showing 1–12 of 87 products</span>
+          <select>
+            <option>Sort by: Featured</option>
+            <option>Price: Low to High</option>
+            <option>Price: High to Low</option>
+            <option>Newest First</option>
+            <option>Best Rated</option>
+          </select>
+        </div>
+
+        <div class="shop-products">
+          <div class="product-card">
+            <div class="product-card-img" style="background-image: url('https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=500&q=80')">
+              <span class="product-badge">Best Seller</span><span class="product-wishlist">♡</span>
+            </div>
+            <div class="product-card-body">
+              <p class="product-category-label">Coffee &amp; Tea</p>
+              <h5>Ethiopian Yirgacheffe Coffee</h5>
+              <div class="product-rating"><span class="stars">★★★★★</span><span class="count">(128)</span></div>
+              <div class="product-price"><span class="current">$18.99</span><span class="original">$24.99</span></div>
+              <a href="product.html" class="btn btn-primary btn-sm">Add to Cart</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card-img" style="background-image: url('https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=500&q=80')">
+              <span class="product-wishlist">♡</span>
+            </div>
+            <div class="product-card-body">
+              <p class="product-category-label">Spices</p>
+              <h5>Authentic Berbere Spice</h5>
+              <div class="product-rating"><span class="stars">★★★★★</span><span class="count">(94)</span></div>
+              <div class="product-price"><span class="current">$12.99</span></div>
+              <a href="product.html" class="btn btn-primary btn-sm">Add to Cart</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card-img" style="background-image: url('https://images.unsplash.com/photo-1611854779393-1b2da9d400fe?w=500&q=80')">
+              <span class="product-badge">New</span><span class="product-wishlist">♡</span>
+            </div>
+            <div class="product-card-body">
+              <p class="product-category-label">Handicrafts</p>
+              <h5>Handwoven Mesob Basket</h5>
+              <div class="product-rating"><span class="stars">★★★★☆</span><span class="count">(56)</span></div>
+              <div class="product-price"><span class="current">$45.00</span></div>
+              <a href="product.html" class="btn btn-primary btn-sm">Add to Cart</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card-img" style="background-image: url('https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=500&q=80')">
+              <span class="product-wishlist">♡</span>
+            </div>
+            <div class="product-card-body">
+              <p class="product-category-label">Beauty</p>
+              <h5>Ethiopian Frankincense Resin</h5>
+              <div class="product-rating"><span class="stars">★★★★★</span><span class="count">(72)</span></div>
+              <div class="product-price"><span class="current">$14.99</span></div>
+              <a href="product.html" class="btn btn-primary btn-sm">Add to Cart</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card-img" style="background-image: url('https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=500&q=80')">
+              <span class="product-badge">Sale</span><span class="product-wishlist">♡</span>
+            </div>
+            <div class="product-card-body">
+              <p class="product-category-label">Coffee &amp; Tea</p>
+              <h5>Sidamo Dark Roast Beans</h5>
+              <div class="product-rating"><span class="stars">★★★★★</span><span class="count">(86)</span></div>
+              <div class="product-price"><span class="current">$16.99</span><span class="original">$21.99</span></div>
+              <a href="product.html" class="btn btn-primary btn-sm">Add to Cart</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card-img" style="background-image: url('https://images.unsplash.com/photo-1590735213920-68192a487bc2?w=500&q=80')">
+              <span class="product-wishlist">♡</span>
+            </div>
+            <div class="product-card-body">
+              <p class="product-category-label">Clothing</p>
+              <h5>White Habesha Kemis Dress</h5>
+              <div class="product-rating"><span class="stars">★★★★★</span><span class="count">(43)</span></div>
+              <div class="product-price"><span class="current">$89.00</span></div>
+              <a href="product.html" class="btn btn-primary btn-sm">Add to Cart</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card-img" style="background-image: url('https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=500&q=80')">
+              <span class="product-wishlist">♡</span>
+            </div>
+            <div class="product-card-body">
+              <p class="product-category-label">Jewelry</p>
+              <h5>Silver Ethiopian Cross Pendant</h5>
+              <div class="product-rating"><span class="stars">★★★★☆</span><span class="count">(37)</span></div>
+              <div class="product-price"><span class="current">$34.99</span></div>
+              <a href="product.html" class="btn btn-primary btn-sm">Add to Cart</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card-img" style="background-image: url('https://images.unsplash.com/photo-1513885535751-8b9238bd345a?w=500&q=80')">
+              <span class="product-wishlist">♡</span>
+            </div>
+            <div class="product-card-body">
+              <p class="product-category-label">Gifts</p>
+              <h5>Ethiopian Coffee Gift Set</h5>
+              <div class="product-rating"><span class="stars">★★★★★</span><span class="count">(61)</span></div>
+              <div class="product-price"><span class="current">$39.99</span></div>
+              <a href="product.html" class="btn btn-primary btn-sm">Add to Cart</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card-img" style="background-image: url('https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=500&q=80')">
+              <span class="product-wishlist">♡</span>
+            </div>
+            <div class="product-card-body">
+              <p class="product-category-label">Coffee &amp; Tea</p>
+              <h5>Harrar Bold Coffee Beans</h5>
+              <div class="product-rating"><span class="stars">★★★★☆</span><span class="count">(52)</span></div>
+              <div class="product-price"><span class="current">$19.99</span></div>
+              <a href="product.html" class="btn btn-primary btn-sm">Add to Cart</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card-img" style="background-image: url('https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=500&q=80')">
+              <span class="product-badge">Popular</span><span class="product-wishlist">♡</span>
+            </div>
+            <div class="product-card-body">
+              <p class="product-category-label">Spices</p>
+              <h5>Mitmita Hot Pepper Blend</h5>
+              <div class="product-rating"><span class="stars">★★★★★</span><span class="count">(78)</span></div>
+              <div class="product-price"><span class="current">$11.99</span></div>
+              <a href="product.html" class="btn btn-primary btn-sm">Add to Cart</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card-img" style="background-image: url('https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=500&q=80')">
+              <span class="product-wishlist">♡</span>
+            </div>
+            <div class="product-card-body">
+              <p class="product-category-label">Beauty</p>
+              <h5>Ethiopian Shea Butter (Raw)</h5>
+              <div class="product-rating"><span class="stars">★★★★☆</span><span class="count">(29)</span></div>
+              <div class="product-price"><span class="current">$22.00</span></div>
+              <a href="product.html" class="btn btn-primary btn-sm">Add to Cart</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card-img" style="background-image: url('https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=500&q=80')">
+              <span class="product-wishlist">♡</span>
+            </div>
+            <div class="product-card-body">
+              <p class="product-category-label">Coffee &amp; Tea</p>
+              <h5>Ethiopian Green Coffee Beans</h5>
+              <div class="product-rating"><span class="stars">★★★★★</span><span class="count">(41)</span></div>
+              <div class="product-price"><span class="current">$15.99</span></div>
+              <a href="product.html" class="btn btn-primary btn-sm">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pagination">
+          <span class="active">1</span>
+          <a href="#">2</a>
+          <a href="#">3</a>
+          <a href="#">4</a>
+          <a href="#">→</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="color:white"><svg class="logo-icon" viewBox="0 0 36 36" fill="none"><ellipse cx="18" cy="18" rx="14" ry="17" fill="#007A3D"/><ellipse cx="18" cy="18" rx="9" ry="12" fill="#F2C94C"/><ellipse cx="18" cy="18" rx="4" ry="7" fill="#DA121A"/></svg><span><span>Ethio</span><span>Market</span></span></a>
+          <p>Bringing the finest Ethiopian products to the world.</p>
+          <div class="footer-social"><a href="#">𝕏</a><a href="#">f</a><a href="#">📷</a><a href="#">▶</a></div>
+          <div class="footer-badge">🇪🇹 Proudly Ethiopian-Owned Business</div>
+        </div>
+        <div><h5>Shop</h5><ul class="footer-links"><li><a href="shop.html">Coffee &amp; Tea</a></li><li><a href="shop.html">Spices</a></li><li><a href="shop.html">Clothing</a></li><li><a href="shop.html">Handicrafts</a></li><li><a href="shop.html">Beauty</a></li></ul></div>
+        <div><h5>Company</h5><ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="blog.html">Blog</a></li><li><a href="#">Contact</a></li></ul></div>
+        <div><h5>Support</h5><ul class="footer-links"><li><a href="#">FAQ</a></li><li><a href="#">Shipping</a></li><li><a href="#">Privacy</a></li><li><a href="#">Terms</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 EthioMarket. All rights reserved.</p></div>
+    </div>
+  </footer>
+
+  <a href="cart.html" class="floating-cart">🛒</a>
+  <script src="js/main.js"></script>
+</body>
+</html>

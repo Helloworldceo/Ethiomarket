@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart – EthioMarket</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="header-top">🌿 Free shipping on orders over $75 — Proudly Ethiopian-owned</div>
+
+  <header class="header">
+    <div class="header-main">
+      <a href="index.html" class="logo">
+        <svg class="logo-icon" viewBox="0 0 36 36" fill="none"><ellipse cx="18" cy="18" rx="14" ry="17" fill="#007A3D"/><ellipse cx="18" cy="18" rx="9" ry="12" fill="#F2C94C"/><ellipse cx="18" cy="18" rx="4" ry="7" fill="#DA121A"/><path d="M18 6 C18 6, 22 14, 18 30 C18 30, 14 14, 18 6Z" fill="#007A3D" opacity="0.6"/></svg>
+        <span><span>Ethio</span><span>Market</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="cart.html" class="active">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#">🔍</a><a href="#">👤</a><a href="cart.html" class="cart-badge">🛒 <span class="count">3</span></a>
+      </div>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-header">
+      <a href="index.html" class="logo"><span><span>Ethio</span><span>Market</span></span></a>
+      <button class="mobile-nav-close" id="mobileNavClose">✕</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="cart.html">Cart</a>
+    </nav>
+  </div>
+
+  <div class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <strong>Shopping Cart</strong>
+      </div>
+      <h1>Shopping Cart (3 items)</h1>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="cart-layout">
+      <!-- Cart Items -->
+      <div class="cart-items">
+        <div class="cart-item">
+          <div class="cart-item-img" style="background-image: url('https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=300&q=80')"></div>
+          <div class="cart-item-info">
+            <h5>Ethiopian Yirgacheffe Coffee Beans</h5>
+            <p class="product-category-label">Coffee &amp; Tea · 1 lb</p>
+            <div class="quantity-selector" style="margin-bottom:0;">
+              <button>−</button>
+              <input type="number" value="2" min="1">
+              <button>+</button>
+            </div>
+          </div>
+          <span class="cart-item-price">$37.98</span>
+          <button class="cart-item-remove" title="Remove">✕</button>
+        </div>
+
+        <div class="cart-item">
+          <div class="cart-item-img" style="background-image: url('https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=300&q=80')"></div>
+          <div class="cart-item-info">
+            <h5>Authentic Berbere Spice Blend</h5>
+            <p class="product-category-label">Spices · 200g</p>
+            <div class="quantity-selector" style="margin-bottom:0;">
+              <button>−</button>
+              <input type="number" value="1" min="1">
+              <button>+</button>
+            </div>
+          </div>
+          <span class="cart-item-price">$12.99</span>
+          <button class="cart-item-remove" title="Remove">✕</button>
+        </div>
+
+        <div class="cart-item">
+          <div class="cart-item-img" style="background-image: url('https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=300&q=80')"></div>
+          <div class="cart-item-info">
+            <h5>Ethiopian Frankincense Resin</h5>
+            <p class="product-category-label">Beauty · 100g</p>
+            <div class="quantity-selector" style="margin-bottom:0;">
+              <button>−</button>
+              <input type="number" value="1" min="1">
+              <button>+</button>
+            </div>
+          </div>
+          <span class="cart-item-price">$14.99</span>
+          <button class="cart-item-remove" title="Remove">✕</button>
+        </div>
+
+        <a href="shop.html" class="btn btn-outline mt-2">← Continue Shopping</a>
+      </div>
+
+      <!-- Order Summary -->
+      <div class="cart-summary">
+        <h3>Order Summary</h3>
+
+        <div class="promo-field">
+          <input type="text" placeholder="Promo code">
+          <button>Apply</button>
+        </div>
+
+        <div class="summary-line">
+          <span>Subtotal</span>
+          <span>$65.96</span>
+        </div>
+        <div class="summary-line">
+          <span>Shipping</span>
+          <span>$9.99</span>
+        </div>
+        <div class="summary-line">
+          <span>Tax</span>
+          <span>$5.28</span>
+        </div>
+        <div class="summary-line total">
+          <span>Total</span>
+          <span class="amount">$81.23</span>
+        </div>
+
+        <a href="checkout.html" class="btn btn-primary btn-lg btn-block mt-3">Proceed to Checkout →</a>
+
+        <div class="secure-badge mt-2">
+          🔒 Secure checkout · SSL encrypted
+        </div>
+
+        <div style="display:flex; justify-content:center; gap:12px; margin-top:16px; font-size:0.8rem; color:var(--color-text-muted);">
+          💳 Visa · Mastercard · PayPal · Chapa
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer" style="margin-top:64px;">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="color:white"><svg class="logo-icon" viewBox="0 0 36 36" fill="none"><ellipse cx="18" cy="18" rx="14" ry="17" fill="#007A3D"/><ellipse cx="18" cy="18" rx="9" ry="12" fill="#F2C94C"/><ellipse cx="18" cy="18" rx="4" ry="7" fill="#DA121A"/></svg><span><span>Ethio</span><span>Market</span></span></a>
+          <p>Bringing the finest Ethiopian products to the world.</p>
+          <div class="footer-social"><a href="#">𝕏</a><a href="#">f</a><a href="#">📷</a><a href="#">▶</a></div>
+        </div>
+        <div><h5>Shop</h5><ul class="footer-links"><li><a href="shop.html">Coffee &amp; Tea</a></li><li><a href="shop.html">Spices</a></li><li><a href="shop.html">Clothing</a></li></ul></div>
+        <div><h5>Company</h5><ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="blog.html">Blog</a></li><li><a href="#">Contact</a></li></ul></div>
+        <div><h5>Support</h5><ul class="footer-links"><li><a href="#">FAQ</a></li><li><a href="#">Shipping</a></li><li><a href="#">Privacy</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 EthioMarket. All rights reserved.</p></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
